@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>AI killed chiptune composers yet?</title>
+  <meta name="description" content="Can an LLM absorb the spirit of 1990s demoscene music creation? One SNDH file, one prompt, two models, seven tracks. Reality by Big Alec, 1992.">
+  <meta name="author" content="Antoine Santo aka NoNameNo^WAB">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="stylesheet" href="style.css">
+  <script src="tracks.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <main class="page">
+    <header class="intro">
+      <p class="kicker">SNDH / Atari ST / 1992–2026</p>
+      <h1>AI killed chiptune<br>composers <span class="accent">yet?</span></h1>
+      <p class="subtitle">An experiment by Antoine Santo aka NoNameNo^WAB</p>
+      <p class="lede">
+        The question came first: can an LLM absorb the spirit of 1990s demoscene music
+        creation? To find out, I gave two models one SNDH file and a single
+        prompt. The file was Big Alec's tune <em>Reality</em>, released in 1992.
+        An SNDH file is not a recording: it contains a small 68000 replay program
+        and the music data, played live by the Atari ST's YM2149 chip. Big Alec
+        was Gunnar Gaubatz, one of the defining composers of the Atari ST demoscene,
+        known for his YM2149 chiptunes with Delta Force.
+      </p>
+      <p>
+        The prompt asked each model to analyse the file, disassemble the 68000
+        replay routine, understand the format, the effects and the composer's
+        style, and then write new tracks from what it had learned. I ran it
+        through Opus and DeepSeek to compare. Seven tracks, three YM2149
+        voices, no samples. The original is at the top of the playlist.
+      </p>
+    </header>
+
+    <section class="listen" aria-labelledby="listen-title">
+      <h2 id="listen-title">Listen</h2>
+
+      <div class="player-box">
+        <div class="transport">
+          <div class="buttons">
+            <button class="button" id="prev" type="button" aria-label="Previous track">prev</button>
+            <button class="button button-play" id="play" type="button" aria-label="Play">play</button>
+            <button class="button" id="next" type="button" aria-label="Next track">next</button>
+            <button class="button" id="loop" type="button" aria-pressed="false" aria-label="Loop track">loop</button>
+          </div>
+          <div class="volume">
+            <label for="vol">vol</label>
+            <input id="vol" type="range" min="0" max="100" value="80" step="1" aria-label="Volume">
+          </div>
+        </div>
+
+        <div class="seek">
+          <span id="cur">0:00</span>
+          <input id="seek" type="range" min="0" max="1000" value="0" step="1" aria-label="Track position">
+          <span id="dur">2:18</span>
+        </div>
+
+        <div class="now" aria-live="polite">
+          <p class="label">now playing</p>
+          <h3 id="nowTitle">Reality</h3>
+          <p class="meta" id="nowMeta">2:18 · Big Alec · 1992 · original SNDH</p>
+          <p class="desc" id="nowDesc">The file that started it. D# minor with a dorian IV, sync-buzzer bass, SID voice on timer D, fake echo and delayed vibrato.</p>
+        </div>
+
+        <div class="playlist-block">
+          <p class="playlist-head"><span>playlist</span><span>08 tracks</span></p>
+          <ol class="playlist" id="playlist"></ol>
+        </div>
+
+        <noscript>
+          <p class="noscript">JavaScript is required for the player.</p>
+        </noscript>
+      </div>
+    </section>
+
+    <section class="outro" aria-labelledby="outro-title">
+      <h2 id="outro-title">Not <span class="accent">yet.</span></h2>
+      <p class="lede">The LLM didn't kill the composer. It learned how to speak to the chip.</p>
+      <p>
+        It took an analysis, a disassembly, a rewritten player, and hard limits
+        on voices, memory and time. And in the end, seven tracks that sound like
+        their model — because the model was a grammar, not a black box.
+      </p>
+      <p>
+        The question isn't whether a machine can imitate Big Alec. It can. The
+        question is what we do with that imitation, and whether the ear can
+        tell. The jukebox is here for that. Listen.
+      </p>
+    </section>
+
+    <p class="repo"><a href="https://github.com/N0NameN0/AIKCCY" target="_blank" rel="noopener noreferrer">github.com/N0NameN0/AIKCCY</a></p>
+
+  </main>
+
+  <audio id="audio" preload="none"></audio>
+</body>
+</html>

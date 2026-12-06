@@ -1,0 +1,15 @@
+# Local development scripts. The published site only needs the static files.
+*.sh
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+*.bak
+.vscode/
+.idea/
+
+# Python caches
+__pycache__/
+*.pyc
