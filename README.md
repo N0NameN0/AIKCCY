@@ -5,7 +5,7 @@
 One Atari ST SNDH file, one prompt, two models, seven new tracks. The source is
 **Reality** by **Big Alec** (Gunnar Gaubatz / Delta Force), released in 1992.
 The original is included for comparison; the seven pastiches were written with
-Opus and DeepSeek.
+DeepSeek and Opus.
 
 Live site: **https://aikccy.wab.com/**  
 Repository: **https://github.com/N0NameN0/AIKCCY**
@@ -15,13 +15,13 @@ Repository: **https://github.com/N0NameN0/AIKCCY**
 | # | Track | Credit | Length |
 |---|---|---|---|
 | 00 | Reality | Big Alec, 1992 — original | 2:18 |
-| 01 | Neon Undertow | Opus | 2:20 |
-| 02 | Copper Mirage | Opus | 1:42 |
-| 03 | Delta Drift | Opus | 1:53 |
-| 04 | Raster Sunrise | Opus | 1:45 |
-| 05 | Cobalt Rain | DeepSeek | 1:53 |
-| 06 | Vector Bloom | DeepSeek | 1:42 |
-| 07 | Midnight Relay | DeepSeek | 2:01 |
+| 01 | Neon Undertow | DeepSeek | 2:20 |
+| 02 | Copper Mirage | DeepSeek | 1:42 |
+| 03 | Delta Drift | DeepSeek | 1:53 |
+| 04 | Raster Sunrise | DeepSeek | 1:45 |
+| 05 | Cobalt Rain | Opus | 1:53 |
+| 06 | Vector Bloom | Opus | 1:42 |
+| 07 | Midnight Relay | Opus | 2:01 |
 
 ## The site
 
@@ -51,7 +51,7 @@ and download links. No artwork, no build step, no external requests.
 
 Single `<audio>` element with custom controls: play/pause, previous/next,
 loop, seek, volume, and auto-advance. The playlist shows number, title,
-`original / opus / deepseek`, duration, and the download link. The
+`original / deepseek / opus`, duration, and the download link. The
 selected-track panel shows the duration, credit, key, tempo and a short
 description.
 
@@ -83,6 +83,6 @@ download; its MP3 is used by the player.
 
 - **Reality** (1992): Big Alec — Gunnar Gaubatz, Delta Force.
 - New tracks and code: Antoine Santo aka NoNameNo^WAB.
-- Tracks 01–04: made with Opus.
-- Tracks 05–07: made with DeepSeek.
+- Tracks 01–04: made with DeepSeek.
+- Tracks 05–07: made with Opus.
 - Tools used during development: `psgplay`, `vasm`, Python, ffmpeg.
